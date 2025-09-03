@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>비교 결과</title></head>
+<body>
+  <h2>언팔로우한 계정</h2>
+  <ul>
+    {% for u in unfollowed %}<li>{{ u }}</li>{% endfor %}
+  </ul>
+
+  <h2>새로 팔로우한 계정</h2>
+  <ul>
+    {% for u in new_followers %}<li>{{ u }}</li>{% endfor %}
+  </ul>
+
+  <p><a href="/download_csv">CSV 다운로드</a></p>
+  <a href="/">다시하기</a>
+</body>
+</html>
