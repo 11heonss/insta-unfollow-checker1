@@ -52,4 +52,6 @@ def privacy():
     return render_template("privacy.html")
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
+    # Render 배포 시 gunicorn이 실행하므로 아래 코드 필요 없음
+    # 로컬 테스트용
+    app.run(host="0.0.0.0", port=5000, debug=True)
